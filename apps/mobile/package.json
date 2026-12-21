@@ -10,7 +10,7 @@
     "assets": "capacitor-assets generate --ios --android --iconBackgroundColor \"#3f6a2e\" --iconBackgroundColorDark \"#1d3316\" --splashBackgroundColor \"#1d3316\" --splashBackgroundColorDark \"#1d3316\""
   },
   "dependencies": {
-    "@capacitor/android": "^8.5.3",
+    "@capacitor/android": "^9.2.0",
     "@capacitor/app": "^8.1.2",
     "@capacitor/core": "^8.5.3",
     "@capacitor/filesystem": "^8.1.5",
