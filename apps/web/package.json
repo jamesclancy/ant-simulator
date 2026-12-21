@@ -10,7 +10,7 @@
     "@capacitor/core": "^8.5.3",
     "@capacitor/filesystem": "^8.1.5",
     "@capacitor/haptics": "^8.0.2",
-    "@capacitor/preferences": "^8.0.1",
+    "@capacitor/preferences": "^9.0.2",
     "@capacitor/status-bar": "^8.0.4",
     "pixi.js": "^8.23.0"
   },
