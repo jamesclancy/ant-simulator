@@ -6,7 +6,7 @@
   "dependencies": {
     "@ant/shared": "workspace:*",
     "@ant/sim": "workspace:*",
-    "@capacitor/app": "^8.1.0",
+    "@capacitor/app": "^9.0.2",
     "@capacitor/core": "^8.5.3",
     "@capacitor/filesystem": "^8.1.5",
     "@capacitor/haptics": "^8.0.2",
